@@ -1,0 +1,10 @@
+com\plataforma\dao\CategoriaController.class
+com\plataforma\dao\InstructorDAO.class
+com\plataforma\dao\CategoriaDAO.class
+com\plataforma\controller\InstructorController.class
+com\plataforma\model\Curso.class
+com\plataforma\controller\CursoController.class
+com\plataforma\dao\CursoDAO.class
+com\plataforma\model\Instructor.class
+com\plataforma\config\Conexion.class
+com\plataforma\model\Categoria.class
